@@ -1,0 +1,5 @@
+# Auto-fixes Log: 12-thought-provokers
+
+| ID | EN Gốc | Bản dịch hiện tại | Phản biện | Đề xuất sửa | Trạng thái sửa | Trạng thái QA |
+| --- | --- | --- | --- | --- | --- | --- |
+| A-01 | `(toàn bộ)` | `EN-only elements` | Tự động dịch + wrap bilingual 4 elements (eng hidden/vn visible). | `[Đã wrap]` | Auto-fixed | Pending Dev |

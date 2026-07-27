@@ -1,0 +1,827 @@
+{
+  "bookName": "introduction-computer-science",
+  "startUrl": "https://openstax.org/books/introduction-computer-science/pages/1-introduction",
+  "generatedAt": "2026-07-23T18:44:08.495Z",
+  "totalPages": 204,
+  "pages": [
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-introduction",
+      "fileName": "1-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/preface",
+      "fileName": "preface.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-1-computer-science",
+      "fileName": "1-1-computer-science.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-2-computer-science-across-the-disciplines",
+      "fileName": "1-2-computer-science-across-the-disciplines.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-3-computer-science-and-the-future-of-society",
+      "fileName": "1-3-computer-science-and-the-future-of-society.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-key-terms",
+      "fileName": "1-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-summary",
+      "fileName": "1-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-review-questions",
+      "fileName": "1-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-conceptual-questions",
+      "fileName": "1-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-practice-exercises",
+      "fileName": "1-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-problem-set-a",
+      "fileName": "1-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-problem-set-b",
+      "fileName": "1-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-thought-provokers",
+      "fileName": "1-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/1-labs",
+      "fileName": "1-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-introduction",
+      "fileName": "2-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-1-computational-thinking",
+      "fileName": "2-1-computational-thinking.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-2-architecting-solutions-with-adaptive-design-reuse-in-mind",
+      "fileName": "2-2-architecting-solutions-with-adaptive-design-reuse-in-mind.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-3-evolving-architectures-into-useable-products",
+      "fileName": "2-3-evolving-architectures-into-useable-products.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-introduction",
+      "fileName": "3-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-1-introduction-to-data-structures-and-algorithms",
+      "fileName": "3-1-introduction-to-data-structures-and-algorithms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-2-algorithm-design-and-discovery",
+      "fileName": "3-2-algorithm-design-and-discovery.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-3-formal-properties-of-algorithms",
+      "fileName": "3-3-formal-properties-of-algorithms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-4-algorithmic-paradigms",
+      "fileName": "3-4-algorithmic-paradigms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-5-sample-algorithms-by-problem",
+      "fileName": "3-5-sample-algorithms-by-problem.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-6-computer-science-theory",
+      "fileName": "3-6-computer-science-theory.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/a-appendix-a-network-design-application-of-algorithms",
+      "fileName": "a-appendix-a-network-design-application-of-algorithms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/index",
+      "fileName": "index.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-key-terms",
+      "fileName": "2-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-summary",
+      "fileName": "2-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-review-questions",
+      "fileName": "2-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-conceptual-questions",
+      "fileName": "2-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-practice-exercises",
+      "fileName": "2-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-problem-set-a",
+      "fileName": "2-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-problem-set-b",
+      "fileName": "2-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-thought-provokers",
+      "fileName": "2-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/2-labs",
+      "fileName": "2-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-key-terms",
+      "fileName": "3-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-summary",
+      "fileName": "3-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-review-questions",
+      "fileName": "3-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-conceptual-questions",
+      "fileName": "3-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-practice-exercises",
+      "fileName": "3-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-problem-set-a",
+      "fileName": "3-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-problem-set-b",
+      "fileName": "3-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-thought-provokers",
+      "fileName": "3-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/3-labs",
+      "fileName": "3-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-introduction",
+      "fileName": "4-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-1-models-of-computation",
+      "fileName": "4-1-models-of-computation.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-2-building-c-programs",
+      "fileName": "4-2-building-c-programs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-3-parallel-programming-models",
+      "fileName": "4-3-parallel-programming-models.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-4-applications-of-programming-models",
+      "fileName": "4-4-applications-of-programming-models.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-introduction",
+      "fileName": "5-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization",
+      "fileName": "5-1-computer-systems-organization.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-2-computer-levels-of-abstraction",
+      "fileName": "5-2-computer-levels-of-abstraction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation",
+      "fileName": "5-3-machine-level-information-representation.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-4-machine-level-program-representation",
+      "fileName": "5-4-machine-level-program-representation.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-5-memory-hierarchy",
+      "fileName": "5-5-memory-hierarchy.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-6-processor-architectures",
+      "fileName": "5-6-processor-architectures.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-introduction",
+      "fileName": "6-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-1-what-is-an-operating-system",
+      "fileName": "6-1-what-is-an-operating-system.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-2-fundamental-os-concepts",
+      "fileName": "6-2-fundamental-os-concepts.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-3-processes-and-concurrency",
+      "fileName": "6-3-processes-and-concurrency.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-4-memory-management",
+      "fileName": "6-4-memory-management.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-5-file-systems",
+      "fileName": "6-5-file-systems.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-6-reliability-and-security",
+      "fileName": "6-6-reliability-and-security.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-introduction",
+      "fileName": "7-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-1-programming-language-foundations",
+      "fileName": "7-1-programming-language-foundations.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-2-programming-language-constructs",
+      "fileName": "7-2-programming-language-constructs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-3-alternative-programming-models",
+      "fileName": "7-3-alternative-programming-models.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-4-programming-language-implementation",
+      "fileName": "7-4-programming-language-implementation.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-introduction",
+      "fileName": "8-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-1-data-management-focus",
+      "fileName": "8-1-data-management-focus.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-2-data-management-systems",
+      "fileName": "8-2-data-management-systems.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-3-relational-database-management-systems",
+      "fileName": "8-3-relational-database-management-systems.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-4-nonrelational-database-management-systems",
+      "fileName": "8-4-nonrelational-database-management-systems.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-5-data-warehousing-data-lakes-and-business-intelligence",
+      "fileName": "8-5-data-warehousing-data-lakes-and-business-intelligence.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-6-data-management-for-shallow-and-deep-learning-applications",
+      "fileName": "8-6-data-management-for-shallow-and-deep-learning-applications.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-7-informatics-and-data-management",
+      "fileName": "8-7-informatics-and-data-management.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-introduction",
+      "fileName": "9-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-1-software-engineering-fundamentals",
+      "fileName": "9-1-software-engineering-fundamentals.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-2-software-engineering-process",
+      "fileName": "9-2-software-engineering-process.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-3-special-topics",
+      "fileName": "9-3-special-topics.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-introduction",
+      "fileName": "10-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-1-patterns-management",
+      "fileName": "10-1-patterns-management.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-2-enterprise-architecture-management-frameworks",
+      "fileName": "10-2-enterprise-architecture-management-frameworks.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-3-solution-architecture-management",
+      "fileName": "10-3-solution-architecture-management.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-introduction",
+      "fileName": "11-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-1-modern-web-applications-architectures",
+      "fileName": "11-1-modern-web-applications-architectures.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-2-sample-responsive-wad-with-bootstrap-and-django",
+      "fileName": "11-2-sample-responsive-wad-with-bootstrap-and-django.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-3-sample-responsive-wad-with-bootstrap-react-and-node",
+      "fileName": "11-3-sample-responsive-wad-with-bootstrap-react-and-node.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-4-sample-responsive-wad-with-bootstrap-react-and-django",
+      "fileName": "11-4-sample-responsive-wad-with-bootstrap-react-and-django.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-5-sample-native-wad-with-react-native-and-node-or-django",
+      "fileName": "11-5-sample-native-wad-with-react-native-and-node-or-django.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application",
+      "fileName": "11-6-sample-ethereum-blockchain-web-2-0-web-3-0-application.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-introduction",
+      "fileName": "12-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-1-introduction-to-cloud-native-applications",
+      "fileName": "12-1-introduction-to-cloud-native-applications.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-2-cloud-based-and-cloud-native-applications-deployment-technologies",
+      "fileName": "12-2-cloud-based-and-cloud-native-applications-deployment-technologies.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-3-example-paas-and-faas-deployments-of-cloud-native-applications",
+      "fileName": "12-3-example-paas-and-faas-deployments-of-cloud-native-applications.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-introduction",
+      "fileName": "13-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-1-hybrid-multicloud-solutions-and-cloud-mashups",
+      "fileName": "13-1-hybrid-multicloud-solutions-and-cloud-mashups.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-2-big-cloud-iaas-mainstream-capabilities",
+      "fileName": "13-2-big-cloud-iaas-mainstream-capabilities.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-3-big-cloud-paas-mainstream-capabilities",
+      "fileName": "13-3-big-cloud-paas-mainstream-capabilities.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-4-towards-intelligent-autonomous-networked-super-systems",
+      "fileName": "13-4-towards-intelligent-autonomous-networked-super-systems.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-introduction",
+      "fileName": "14-introduction.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-1-cyber-resources-management-frameworks",
+      "fileName": "14-1-cyber-resources-management-frameworks.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-2-cybersecurity-deep-dive",
+      "fileName": "14-2-cybersecurity-deep-dive.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-3-governing-the-use-of-cyber-resources",
+      "fileName": "14-3-governing-the-use-of-cyber-resources.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-key-terms",
+      "fileName": "4-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-summary",
+      "fileName": "4-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-review-questions",
+      "fileName": "4-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-conceptual-questions",
+      "fileName": "4-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-practice-exercises",
+      "fileName": "4-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-problem-set-a",
+      "fileName": "4-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-problem-set-b",
+      "fileName": "4-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-thought-provokers",
+      "fileName": "4-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/4-labs",
+      "fileName": "4-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-key-terms",
+      "fileName": "5-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-summary",
+      "fileName": "5-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-review-questions",
+      "fileName": "5-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-conceptual-questions",
+      "fileName": "5-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-practice-exercises",
+      "fileName": "5-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-problem-set-a",
+      "fileName": "5-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-problem-set-b",
+      "fileName": "5-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-thought-provokers",
+      "fileName": "5-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/5-labs",
+      "fileName": "5-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-key-terms",
+      "fileName": "6-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-summary",
+      "fileName": "6-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-review-questions",
+      "fileName": "6-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-conceptual-questions",
+      "fileName": "6-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-practice-exercises",
+      "fileName": "6-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-problem-set-a",
+      "fileName": "6-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-problem-set-b",
+      "fileName": "6-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-thought-provokers",
+      "fileName": "6-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/6-labs",
+      "fileName": "6-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-key-terms",
+      "fileName": "7-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-summary",
+      "fileName": "7-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-review-questions",
+      "fileName": "7-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-conceptual-questions",
+      "fileName": "7-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-practice-exercises",
+      "fileName": "7-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-problem-set-a",
+      "fileName": "7-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-problem-set-b",
+      "fileName": "7-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-thought-provokers",
+      "fileName": "7-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/7-labs",
+      "fileName": "7-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-key-terms",
+      "fileName": "8-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-summary",
+      "fileName": "8-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-review-questions",
+      "fileName": "8-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-conceptual-questions",
+      "fileName": "8-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-practice-exercises",
+      "fileName": "8-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-problem-set-a",
+      "fileName": "8-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-problem-set-b",
+      "fileName": "8-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-thought-provokers",
+      "fileName": "8-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/8-labs",
+      "fileName": "8-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-key-terms",
+      "fileName": "9-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-summary",
+      "fileName": "9-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-review-questions",
+      "fileName": "9-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-conceptual-questions",
+      "fileName": "9-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-practice-exercises",
+      "fileName": "9-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-problem-set-a",
+      "fileName": "9-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-problem-set-b",
+      "fileName": "9-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-thought-provokers",
+      "fileName": "9-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/9-labs",
+      "fileName": "9-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-key-terms",
+      "fileName": "10-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-summary",
+      "fileName": "10-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-review-questions",
+      "fileName": "10-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-conceptual-questions",
+      "fileName": "10-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-practice-exercises",
+      "fileName": "10-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-problem-set-a",
+      "fileName": "10-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-problem-set-b",
+      "fileName": "10-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-thought-provokers",
+      "fileName": "10-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/10-labs",
+      "fileName": "10-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-key-terms",
+      "fileName": "11-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-summary",
+      "fileName": "11-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-review-questions",
+      "fileName": "11-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-conceptual-questions",
+      "fileName": "11-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-practice-exercises",
+      "fileName": "11-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-problem-set-a",
+      "fileName": "11-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-problem-set-b",
+      "fileName": "11-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-thought-provokers",
+      "fileName": "11-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/11-labs",
+      "fileName": "11-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-key-terms",
+      "fileName": "12-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-summary",
+      "fileName": "12-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-review-questions",
+      "fileName": "12-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-conceptual-questions",
+      "fileName": "12-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-practice-exercises",
+      "fileName": "12-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-problem-set-a",
+      "fileName": "12-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-problem-set-b",
+      "fileName": "12-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-thought-provokers",
+      "fileName": "12-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/12-labs",
+      "fileName": "12-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-key-terms",
+      "fileName": "13-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-summary",
+      "fileName": "13-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-review-questions",
+      "fileName": "13-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-conceptual-questions",
+      "fileName": "13-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-practice-exercises",
+      "fileName": "13-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-problem-set-a",
+      "fileName": "13-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-problem-set-b",
+      "fileName": "13-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-thought-provokers",
+      "fileName": "13-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/13-labs",
+      "fileName": "13-labs.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-key-terms",
+      "fileName": "14-key-terms.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-summary",
+      "fileName": "14-summary.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-review-questions",
+      "fileName": "14-review-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-conceptual-questions",
+      "fileName": "14-conceptual-questions.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-practice-exercises",
+      "fileName": "14-practice-exercises.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-problem-set-a",
+      "fileName": "14-problem-set-a.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-problem-set-b",
+      "fileName": "14-problem-set-b.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-thought-provokers",
+      "fileName": "14-thought-provokers.html"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-computer-science/pages/14-labs",
+      "fileName": "14-labs.html"
+    }
+  ],
+  "title": "Introduction to Computer Science",
+  "coverUrl": "https://assets.openstax.org/oscms-prodcms/media/documents/introduction_to_computer_science_web_card.svg",
+  "coverFile": "cover.svg"
+}

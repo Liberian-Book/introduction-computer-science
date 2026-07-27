@@ -1,0 +1,199 @@
+<html><head><link rel="stylesheet" href="./style.css"></head><body><h2 data-type="document-title" id="page_90f6c9d7-d223-4d91-97be-229daecea06d_titlecreatedbycookbook" data-rex-keep="true"><span class="os-number">8.2</span>
+<span class="os-divider"> </span>
+<span data-type="" itemprop="" class="os-text">Data Management Systems</span>
+</h2>
+    
+    <section data-depth="1" class="learning-objectives" id="sect-00001"><h3 data-type="title">Learning Objectives</h3>
+    <p id="para-00001">By the end of this section, you will be able to:</p>
+    <ul id="list-00001">
+    <li>Define important terms and characteristics of data management systems</li>
+    <li>Explain the various aspects that characterize database management systems</li>
+    </ul>
+    </section>
+    
+    <p id="para-00002">Remember that data are any raw facts you can collect such as the number 48502. When we process the data, we have information that has meaning. For example, the number 48502 is a zip code. When we have a collection of related data, we call it a database. To store, retrieve, edit, and maintain the related data in the database we need a system called a <span data-type="term" class="no-emphasis" id="term-00001" group-by="d">database management system (DBMS)</span>.</p>
+    
+    <section data-depth="1" id="sect-00002"><h3 data-type="title">Definition and Characteristics</h3>
+    <p id="para-00003">Data, data model, database, and DBMS concepts are connected to each other. Data relate to known facts that can be recorded and have an implicit meaning. A <span data-type="term" id="term-00002" group-by="d">data model</span> is an abstract model that contains a set of concepts to describe the structure of a database, the operations for manipulating these structures, and certain constraints that the database should obey. A database is a collection of related data items within a specific business process or problem setting; an example of a large commercial database is the one maintained by amazon.com. A DBMS is the software package used to define, create, use, and maintain a database while considering appropriate security measures. A <span data-type="term" id="term-00003" group-by="m">miniworld</span>, or universe of discourse (UoD), represents some aspect of the real-world data that are stored in a database (e.g., student grades at a university). There are many characteristics of the database approach such as being superior to the file approach in terms of efficiency, consistency, and maintenance; providing loose coupling between applications and data as well as facilities for data querying and retrieval; removing redundancy and cleansing the data; supporting multiuser <span data-type="term" class="no-emphasis" id="term-00004" group-by="t">transaction</span>s that allow multiple users to access the same data and multiple views of the data; and allowing sharing data between users and applications.</p>
+    <div data-type="note" class="think-through ui-has-child-title" id="note-00001"><header><h3 class="os-title" data-type="title">
+  <span class="os-title-label">Think It Through</span>
+</h3></header><section>
+<div class="os-note-body"><h4 data-type="title" class="os-subtitle">
+  <span class="os-subtitle-label">University Miniworld</span>
+</h4>
+    <p id="para-00004">Let us think about the university as a miniworld. In this miniworld, we need to define a <span data-type="term" class="no-emphasis" id="term-00005" group-by="d">data dictionary</span> to describe the following: students, courses, sections, departments, and instructors.</p>
+    <p id="para-00005">Suggest a miniworld that would be part of a university environment. Define the main entries to be included such as STUDENTs = ID + FirstName + LastName.</p>
+    <!--<para id="para-00006">[Answer: STUDENTs = (ID + FirstName + LastName)</para>
+    <para id="para-00007">COURSEs = (ID + Name + InstructorID)</para>
+    <para id="para-00008">SECTIONs of COURSEs = (ID + CourseID)</para>
+    <para id="para-00009">DEPARTMENTs = (ID + Name)</para>
+    <para id="para-00010">INSTRUCTORs = (ID +FirstName + LastName)]</para>-->
+    </div></section></div>
+    <section data-depth="2" id="sect-00003"><h4 data-type="title">Applications of Database Technology</h4>
+    <p id="para-00011">A <span data-type="term" id="term-00006" group-by="d">database application</span> is a program or piece of software designed to collect, store, access, retrieve, and manage information efficiently and securely. The following are some examples of database applications: multimedia applications (e.g., YouTube, Spotify), biometric applications (e.g., fingerprints, retina scans), wearable applications (e.g., Fitbit, Apple Watch), <span data-type="term" class="no-emphasis" id="term-00007" group-by="G">Geographic Information Systems (GIS)</span> applications (e.g., <span data-type="term" class="no-emphasis" id="term-00008" group-by="G">Google Maps</span>), sensor applications (e.g., nuclear power reactor), big data applications (e.g., Walmart), and IoT applications (e.g., Telematics).</p>
+    <div data-type="note" class="concepts-practice ui-has-child-title" id="note-00002"><header><h3 class="os-title" data-type="title">
+  <span class="os-title-label">Concepts In Practice</span>
+</h3></header><section>
+<div class="os-note-body"><h4 data-type="title" class="os-subtitle">
+  <span class="os-subtitle-label">Specialized Database Systems</span>
+</h4>
+    <p id="para-00012">Database systems are fascinating because they must be given the ability to model various types of data at various levels of abstractions and various levels of details; therefore, it is possible to create specialized systems that can help people in various research domains and industries represent and use their data in the best possible way. For example, <span data-type="term" class="no-emphasis" id="term-00009" group-by="S">SciDB</span> is an open-source data management system intended primarily for use in application areas that involve very large-scale array data. SciDB can be used to support a large variety of scientific applications used in astronomy, remote sensing and climate modeling, bioscience information management, risk management systems for financial applications, and web log data analysis.</p>
+    </div></section></div>
+    </section>
+    <section data-depth="2" id="sect-00004"><h4 data-type="title">Elements of Database Systems</h4>
+    <p id="para-00013">The major elements of a database management system include hardware, software, data, procedures, language, and users. Hardware includes the physical devices such as computers and hard disks. Software refers to the set of programs that are used to manage and control a database. Data includes raw data and information organized and processed within the database. Procedures are instructions used to manage the database. A <span data-type="term" id="term-00011" group-by="d">database user</span> is a person who has the privileges to access, analyze, update, and maintain the data (e.g., <span data-type="term" class="no-emphasis" id="term-00012" group-by="i">information architect</span>, <span data-type="term" class="no-emphasis" id="term-00013" group-by="d">database designer</span>, database administrator, database application developer, and business user). A <span data-type="term" id="term-00014" group-by="d">database language</span> is used to write instructions to access and update data in the database. <a href="8-2-data-management-systems#table-00001" class="autogenerated-content" aria-label="View Table 8.1">Table 8.1</a> shows different examples of database languages along with definitions, and examples.</p>
+    <div class="os-table" id="table-00001"><table data-id="table-00001" data-summary=" "><thead>
+    <tr valign="top" class="header-row">
+    <th data-valign="top" data-align="center" scope="col">Language</th>
+    <th data-valign="top" data-align="center" scope="col">Definition</th>
+    <th data-valign="top" data-align="center" scope="col">Relational DBMS (SQL)</th>
+    </tr>
+    </thead><tbody>
+    <tr valign="top">
+    <td data-valign="top" data-align="left"><span data-type="term" id="term-00015" group-by="d">database description language (DDL)</span></td>
+    <td data-valign="top" data-align="left">Used to create, update, and delete storage structures in a database management system</td>
+    <td data-valign="top" data-align="left"><pre data-type="code" class="sql inline-code" data-lang="sql"><span class="hljs-keyword">CREATE</span> <span class="hljs-keyword">TABLE</span>
+table_name (
+&nbsp;&nbsp;&nbsp;&nbsp;column1 datatype,
+&nbsp;&nbsp;&nbsp;&nbsp;column2 datatype,
+&nbsp;&nbsp;&nbsp;&nbsp;column3 datatype,
+&nbsp;&nbsp;&nbsp;&nbsp;…
+);</pre></td>
+    </tr>
+    <tr valign="top">
+    <td data-valign="top" data-align="left"><span data-type="term" id="term-00016" group-by="d">data manipulation language (DML)</span></td>
+    <td data-valign="top" data-align="left">Used to create, update, and delete data in a database management system</td>
+    <td data-valign="top" data-align="left"><pre data-type="code" class="sql inline-code" data-lang="sql"><span class="hljs-keyword">UPDATE</span> table_name
+<span class="hljs-keyword">SET</span> column1 <span class="hljs-operator">=</span> value1, column2 <span class="hljs-operator">=</span> value2, column3 <span class="hljs-operator">=</span> value3, …
+<span class="hljs-keyword">WHERE</span> <span class="hljs-keyword">condition</span>;</pre></td>
+    </tr>
+    <tr valign="top">
+    <td data-valign="top" data-align="left"><span data-type="term" id="term-00017" group-by="d">data query language (DQL)</span></td>
+    <td data-valign="top" data-align="left">Used to query the database</td>
+    <td data-valign="top" data-align="left"><pre data-type="code" class="sql inline-code" data-lang="sql"><span class="hljs-keyword">SELECT</span> expressions
+<span class="hljs-keyword">FROM</span> table_name
+<span class="hljs-keyword">WHERE</span> conditions;</pre></td>
+    </tr>
+    <tr valign="top">
+    <td data-valign="top" data-align="left"><span data-type="term" id="term-00018" group-by="d">data control language (DCL)</span></td>
+    <td data-valign="top" data-align="left">Used to control the use of features that are available in the database management system.</td>
+    <td data-valign="top" data-align="left"><pre data-type="code" class="sql inline-code" data-lang="sql"><span class="hljs-keyword">GRANT</span> [privilege]
+<span class="hljs-keyword">ON</span> [object]
+<span class="hljs-keyword">TO</span> [<span class="hljs-keyword">user</span>]</pre></td>
+    </tr>
+    </tbody></table><div class="os-caption-container">
+  <span class="os-title-label">Table </span>
+  <span class="os-number">8.1</span>
+  <span class="os-divider"> </span>
+<span class="os-title" data-type="title">Database Languages</span>
+
+  <span class="os-divider"> </span>
+</div>
+</div>
+    </section>
+    <section data-depth="2" id="sect-00005"><h4 data-type="title">Database Systems and Database Management</h4>
+    <p id="para-00014">There are many advantages to using a DBMS such as controlling redundancy in data storage. When the same piece of data is held in two separate places in the database, <span data-type="term" id="term-00019" group-by="d">data redundancy</span> can occur. DBMS improves development and maintenance efforts, sharing of data among multiple users, and restricting unauthorized access to data. For example, only the DBA staff uses privileged commands and facilities providing persistent storage for program objects (e.g., object-oriented DBMSs make program objects persistent), providing storage structures (e.g., <span data-type="term" class="no-emphasis" id="term-00020" group-by="i">index</span>es) for efficient query processing. Additionally, a DBMS provides data independence, which helps the user to easily make changes to the database.</p>
+    <p id="para-00015">There are two types of data independence. The first, <span data-type="term" id="term-00021" group-by="p">physical data independence</span>, separates the conceptual level from the physical level (e.g., using a new storage device such as a hard drive); the second, <span data-type="term" id="term-00022" group-by="l">logical data independence</span>, separates any changes in the data from the data format. DBMS provides integrity rules by adding a <span data-type="term" class="no-emphasis" id="term-00023" group-by="p">primary key</span> to guarantee that every record is unique. DBMS allows you to manage structured, semistructured, and unstructured data.</p>
+    <p id="para-00016">Data that have been organized into a formatted database and have relational keys (e.g., relational data) are called <span data-type="term" id="term-00024" group-by="s">structured data</span>. Data that are not organized in a formatted database but have some organized properties (e.g., XML data) are called <span data-type="term" id="term-00025" group-by="s">semistructured data</span>. Data that are not organized in a formatted database and do not have organized properties (e.g., PDF) are called <span data-type="term" id="term-00026" group-by="u">unstructured data</span>. The DBMS provides a backup copy of the entire database, which is backed up as decided, perhaps once a day. The backup copy should be stored in a secured location and is used to restore the database in the event of failure, loss, or damage to the original data.</p>
+    <div data-type="note" class="tech-everyday ui-has-child-title" id="note-00003"><header><h3 class="os-title" data-type="title">
+  <span class="os-title-label">Technology in Everyday Life</span>
+</h3></header><section>
+<div class="os-note-body"><h4 data-type="title" class="os-subtitle">
+  <span class="os-subtitle-label">Databases Impact All Industries</span>
+</h4>
+    <p id="para-00017">Databases, database technology, and “big data” (complex datasets) have a tremendous impact in industries such as banking, insurance, retail, health care, real estate, e-commerce, law, education, and more recently, social networks. Data collection is also impacting advancements in the fields of medicine, environmental studies, science, and mobile technology.</p>
+    <p id="para-00018">Can you think of any other industries in which the use of big data is surprising? Does big data benefit the users or the collectors? Will big data enable more scientific research and/or discoveries? Why or why not?</p>
+    </div></section></div>
+    </section>
+    </section>
+    
+    <section data-depth="1" id="sect-00006"><h3 data-type="title">DBMS Facets</h3>
+    <p id="para-00019">DBMS includes various components as in <a href="8-2-data-management-systems#fig-00001" class="autogenerated-content" aria-label="View Figure 8.6">Figure 8.6</a>. <span data-type="term" id="term-00027" group-by="D">DBMS interface</span> is the main line of communication between the database and the user. There are many types of interfaces such as web-based, stand-alone query language, command line, forms-based, graphical user interface (GUI), natural language, admin, and network.</p>
+    <div class="os-figure" id="fig-00001"><figure data-id="fig-00001" class="scaled-down ui-has-child-figcaption">
+    <span data-type="media" data-alt="DBMS component chart: DDL, Queries, Applications, Database, double arrowed to DBMS Interfaces. DBMS consists of: DBMS, Query Processor, Storage Manager. Disk storage and Database files and data dictionary at bottom.">
+    <button type="button" aria-label="Click to enlarge image of DBMS component chart: DDL, Queries, Applications, Database, double arrowed to DBMS Interfaces. DBMS consists of: DBMS, Query Processor, Storage Manager. Disk storage and Database files and data dictionary at bottom." class="image-button-wrapper"><img src="../assets/img-8-2-1.webp" data-media-type="image/jpeg" alt="DBMS component chart: DDL, Queries, Applications, Database, double arrowed to DBMS Interfaces. DBMS consists of: DBMS, Query Processor, Storage Manager. Disk storage and Database files and data dictionary at bottom." width="911" height="801" loading="lazy"></button>
+    </span>
+    
+    <figcaption class="os-caption-container">
+  <span class="os-title-label">Figure </span>
+<span class="os-number">8.6</span>
+
+
+
+  <span class="os-divider"> </span>
+  <span class="os-caption">DBMS includes multiple components: DBMS interface, query processor, storage manager, connection manager, security manager, DDL compiler, and database utilities. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>
+</figcaption></figure></div>
+    <p id="para-00020">A <span data-type="term" id="term-00028" group-by="c">connection manager</span> manages reports, books, objects, and batches. For each database, the connection manager provides the connection name, data source type, and value. A <span data-type="term" id="term-00029" group-by="s">security manager</span> is a collection of processes used to secure the database from threats. The <span data-type="term" id="term-00030" group-by="d">data description language (DDL) compiler</span> translates statements in a high-level language into low-level instructions that the query evaluation engine understands. A <span data-type="term" id="term-00031" group-by="q">query processor</span> acts as an intermediary between users and the DBMS data engine to communicate query requests including DML compiler, query parser, query rewriter, query <span data-type="term" class="no-emphasis" id="term-00032" group-by="o">optimizer</span>, and query executor. A <span data-type="term" id="term-00033" group-by="s">storage manager</span> is a program that is responsible for editing, storing, updating, deleting, and retrieving data in the database such as transaction manager, buffer manager, lock manager, and recovery manager. <span data-type="term" id="term-00034" group-by="D">DBMS utilities</span> are a set of utilities for managing and controlling database activities such as loading utility, reorganization utility, performance-monitoring utilities, user management utilities, and backup and recovery utility. <a href="8-2-data-management-systems#fig-00002" class="autogenerated-content" aria-label="View Figure 8.7">Figure 8.7</a> illustrates the navigation window, results window, log window, and query window.</p>
+    <div class="os-figure" id="fig-00002"><figure data-id="fig-00002" class="ui-has-child-figcaption">
+    <span data-type="media" data-alt="Screenshot illustrating a navigation window, results window, log window, and query window.">
+    <button type="button" aria-label="Click to enlarge image of Screenshot illustrating a navigation window, results window, log window, and query window." class="image-button-wrapper"><img src="../assets/img-8-2-2.webp" data-media-type="image/jpeg" alt="Screenshot illustrating a navigation window, results window, log window, and query window." width="1100" height="756" loading="lazy"></button>
+    
+    </span>
+    
+    <figcaption class="os-caption-container">
+  <span class="os-title-label">Figure </span>
+<span class="os-number">8.7</span>
+
+
+
+  <span class="os-divider"> </span>
+  <span class="os-caption">This sample MySQL Workbench graphical user interface shows the navigation window, query window, and result window. (credit: used with permission from Oracle)</span>
+</figcaption></figure></div>
+    
+    <section data-depth="2" id="sect-00007"><h4 data-type="title">Data Model Categories</h4>
+    <p id="para-00022">Data models can be conceptual (represented using EER or UML notations), logical, physical, or self-describing. The various logical data models can be categorized as follows:</p>
+    <ul id="list-00002">
+    <li>A <span data-type="term" id="term-00035" group-by="h">hierarchical DBMS</span> is a data model in which the data are organized into a treelike model, DML is procedural and record-oriented, the query processor is logical, and internal data models are intertwined (e.g., IMS from IBM).</li>
+    <li>A <span data-type="term" id="term-00036" group-by="n">network DBMS</span> is a data model in which the data are organized into a network model, DML is procedural and record-oriented, the query processor is logical, and internal data models are intertwined (e.g., CA-IDMS from Computer Associates).</li>
+    <li>A <span data-type="term" id="term-00037" group-by="r">relational DBMS</span> is a data model in which the data are organized into a relational data model, use SQL as a declarative and set-oriented database, the query processor has a strict separation between the logical and internal data model. Relational DBMSs are the most popular in the industry (e.g., MySQL open-source database from Oracle, Oracle DBMS, DB2 from IBM, and Microsoft SQL).</li>
+    <li>An <span data-type="term" id="term-00038" group-by="o">object-oriented DBMS</span> is a data model in which the data are organized into an OO data model, avoiding impedance mismatch when used with an OO host language. It is also called OODBMS or ODB (e.g., db4o open-source database from Versant, Caché from Intersystems, GemStone/S from GemTalk Systems, which are only successful in niche markets, due to their complexity).</li>
+    <li>An <span data-type="term" id="term-00039" group-by="X">XML DBMS</span> is a data model in which the data are using the XML data model to store data. XML could be native XML DBMS (e.g., BaseX and eXist), which map the tree structure of an XML document to a physical storage structure, or XML-enabled DBMS (e.g., Oracle and IBM Db2) are existing DBMS that are extended with facilities to store XML data.</li>
+    <li>A not-only SQL DBMS, or <span data-type="term" id="term-00040" group-by="N">NoSQL DBMS</span>, comes in a variety of big unstructured data classified as a document, a graph, <span data-type="term" class="no-emphasis" id="term-00041" group-by="k">key-value store</span>s, and <span data-type="term" class="no-emphasis" id="term-00042" group-by="c">column-oriented database</span>s. NoSQL DBMS focuses on scalability and the ability to cope with irregular or highly volatile data structures (e.g., <span data-type="term" class="no-emphasis" id="term-00043" group-by="A">Apache Hadoop</span>, <span data-type="term" class="no-emphasis" id="term-00044" group-by="M">MongoDB</span>, <span data-type="term" class="no-emphasis" id="term-00045" group-by="N">Neo4j</span>). The irregular data structures appear when the data don’t follow a specific order or nature. The volatile data are usualy stored in cache memory and is easy to lose.</li>
+    </ul>
+    </section>
+    <section data-depth="2" id="sect-00008"><h4 data-type="title">Single vs. Multiuser DBMSs</h4>
+    <p id="para-00023">With a <span data-type="term" id="term-00046" group-by="s">single-user DBMS</span>, only one user at a time can use the database. A <span data-type="term" id="term-00047" group-by="m">multiuser DBMS</span> allows many users to use the database concurrently. A multiuser DBMS is illustrated in <a href="8-2-data-management-systems#fig-00003" class="autogenerated-content" aria-label="View Figure 8.8">Figure 8.8</a>.</p>
+    <div class="os-figure" id="fig-00003"><figure data-id="fig-00003" class="scaled-down ui-has-child-figcaption">
+    <span data-type="media" data-alt="Illustration of multiple laptops connected to server, with incoming arow leading to dispatcher, leading to Server instance 1, 2, and 3, connecting back at Database.">
+    <button type="button" aria-label="Click to enlarge image of Illustration of multiple laptops connected to server, with incoming arow leading to dispatcher, leading to Server instance 1, 2, and 3, connecting back at Database." class="image-button-wrapper"><img src="../assets/img-8-2-3.webp" data-media-type="image/jpeg" alt="Illustration of multiple laptops connected to server, with incoming arow leading to dispatcher, leading to Server instance 1, 2, and 3, connecting back at Database." width="730" height="920" loading="lazy"></button>    
+    </span>
+    
+    <figcaption class="os-caption-container">
+  <span class="os-title-label">Figure </span>
+<span class="os-number">8.8</span>
+
+
+
+  <span class="os-divider"> </span>
+  <span class="os-caption">Multiple users are accessing the same system at the same time in this multiuser DBMS. (attribution: Copyright Rice University, OpenStax, under CC BY NC-SA 4.0 license)</span>
+</figcaption></figure></div>
+    </section>
+    <section data-depth="2" id="sect-00009"><h4 data-type="title">DBMS Users</h4>
+    <p id="para-00024">DBMS users may be divided into actors on the scene who use and control the database content; design, develop, and maintain database applications such as database administrators and database designers; and workers behind the scenes who design and develop the DBMS software and related tools as well as the computer systems operators, including system designers and developers.</p>
+    </section>
+    <section data-depth="2" id="sect-00010"><h4 data-type="title">DBMS Architectures</h4>
+    <p id="para-00025">There are various types of database architectures as follows: centralized DBMS architecture, n-tier DBMS architecture, cloud DBMS architecture, federated DBMS, and in-memory DBMS. In <span data-type="term" id="term-00048" group-by="c">centralized DBMS architecture</span>, the data are maintained on a centralized server at a single location while client-server DBMS architecture has one or more client computers connected to a central server over a network. Active clients request services from passive servers. An <span data-type="term" id="term-00049" group-by="n">n-tier DBMS architecture</span> usually divides an application into three tiers/layers: the presentation tier, the logic tier, and the data tier (e.g., a client with GUI functionality, an application server with applications, a database server with a DBMS and a database, and a web server for web-based access). In <span data-type="term" id="term-00050" group-by="c">cloud DBMS architecture</span>, the DBMS and database are hosted by a third-party cloud provider (e.g., Apache Cassandra project and Google’s BigTable). A <span data-type="term" id="term-00051" group-by="f">federated DBMS</span> provides a uniform interface to multiple underlying data sources which hide the underlying storage details to facilitate data access. An <span data-type="term" id="term-00052" group-by="i">in-memory DBMS</span> stores all data in internal memory instead of slower external storage (e.g., disk; often used for real-time purposes such as HANA from SAP).</p>
+    </section>
+    <section data-depth="2" id="sect-00011"><h4 data-type="title">DBMS Usage Areas</h4>
+    <p id="para-00026">DBMS applications include the following: online transaction processing, online analytical processing, big data and analytics, multimedia DBMS, and open-source DBMS. In <span data-type="term" id="term-00053" group-by="o">online transaction processing (OLTP)</span>, the focus is on managing operational or transactional data. The database server must be able to process lots of simple <span data-type="term" class="no-emphasis" id="term-00054" group-by="t">transaction</span>s per unit of time. A DBMS must have good support for processing a high volume of short and simple queries (e.g., RDBMS). In <span data-type="term" id="term-00055" group-by="o">online analytical processing (OLAP)</span>, the focus is on using operational data for tactical or strategical decision-making. A limited number of users formulate complex queries to analyze the data. Therefore, the DBMS should support efficient processing of complex queries, which often come in smaller volumes (e.g., <span data-type="term" class="no-emphasis" id="term-00056" group-by="d">data warehouse</span>s). For example, complex SQL queries involve using queries beyond just the SELECT and WHERE commands. OLAP uses cube as a data structure that represents multiple dimensions to help in data analysis. In big data and analytics, the focus is on more flexible or even schemaless database structure, storing unstructured information such as emails, text documents, X (formerly Twitter) posts, Facebook posts (e.g., NoSQL databases). A <span data-type="term" id="term-00057" group-by="m">multimedia DBMS</span> provides storage of multimedia data such as text, images, audio, video, and 3-D games; it should also provide content-based query facilities. An <span data-type="term" id="term-00058" group-by="o">open-source DBMS</span> is publicly available and can be extended by anyone (e.g., MySQL from Oracle).</p>
+    </section>
+    </section>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </body></html>
